@@ -1,0 +1,128 @@
+body{
+    background-color: white;
+    font-family: verdana, Arial, sans-serif;
+    margin: 20px; 
+}
+
+h1{
+    
+    background-image: url("..images/silverware.jpg");
+    background-repeat: repeat;
+    background: #F0F0F0;
+    color: #6da014;
+    font-size: 22pt;
+    font-weight: bold;
+    font-family: Georgia, Garamond serif;
+    letter-spacing: 4px;
+    text-decoration: underline;
+}
+
+.grand{
+    text-align: center;
+}
+a{
+    color: #6da014;
+}
+blockquote{
+    background-color: #ffffA8;
+    font-style: italic;
+    padding: 10px;
+}
+
+.hero{
+    background: linear-gradient(
+        rgba(74,44,42,0.75),
+        rgba(74,44,42,0.75)
+    ),
+    url("images/pie-banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:#FFF8F0;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.3rem;
+}
+.btn{
+    background:#E6B566;
+    color:#4A2C2A;
+    padding:14px 30px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#C68B59;
+    transform:translateY(-3px);
+}
+
+.card{
+    background:#FFF8F0;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    border-top:5px solid #E6B566;
+}
+body{
+    background:#F3F4F6;
+}
+
+nav{
+    background:#1F2937;
+}
+
+nav a{
+    color:white;
+}
+
+.btn{
+    background:#F97316;
+    color:white;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+}
+body{
+    background:#FAF7F0;
+    color:#111827;
+}
+
+nav{
+    background:#111827;
+}
+
+nav a{
+    color:#D4AF37;
+}
+
+.btn{
+    background:#D4AF37;
+    color:#111827;
+}
+.wel{
+    text-decoration: none;
+    background-color: transparent;
+    color: #1F2937;
+
+}
+.logo{
+    color: #E6B566;
+    padding: 0%;
+    margin: 0%;
+}
